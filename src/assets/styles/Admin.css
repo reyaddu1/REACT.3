@@ -1,0 +1,15 @@
+.admin-container {
+  display: flex;
+  min-height: 100vh;
+}
+.sidebar {
+  width: 200px;
+  background-color: #2b2b2b;
+  color: white;
+  padding: 20px;
+}
+.admin-content {
+  padding: 20px;
+  background-color: #e0e0e0;
+  flex-grow: 1;
+}

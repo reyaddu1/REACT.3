@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #f4f4f4;
+}
+.nav-links {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  background-color: #2b2b2b;
+  color: white;
+}
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+.content {
+  min-height: 80vh;
+  padding: 20px;
+}
+.card {
+  background-color: white;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 8px;
+  width: 200px;
+  display: inline-block;
+}
